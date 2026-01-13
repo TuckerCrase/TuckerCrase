@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi there! I'm Tucker
+
+I am currently pursuing a Bachelor of Science degree in Computer Engineering at Wright State University.
+
+## Top Projects
+
+- Multi-Threaded Password Cracker (Java)
+  - A program that tries all possible 5-character passwords for an encrypted ZIP file across multiple threads.
+
+- Delivery Service Simulator (Java)
+  - A program that simulates the delivery process of packages between trucks on a busy roadway and drones.
 
 <!--
 **TuckerCrase/TuckerCrase** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
